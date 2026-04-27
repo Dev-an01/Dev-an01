@@ -1,8 +1,52 @@
-- 👋 Hi, I’m Anand Jaiswal
-- 👀 I’m interested in AI , Software Development,Competitive Programming & Low Level Programming.
-- 📫 How to reach me anand230703@gmail.com/abstractanand@outlook.com  
+<h1 align="center">Hi 👋, I'm Anand Jaiswal</h1>
 
-<!---
-Sterben230703/Sterben230703 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  🚀 AI • Backend Systems • Competitive Programming • Low-Level Programming
+</p>
+
+---
+
+## 🔥 About Me
+
+* 🎓 B.Tech CSE @ IIITDM Jabalpur
+* ⚙️ Building **scalable backend systems + ML-powered applications**
+* 🧠 Interested in **AI systems, real-time pipelines, and performance engineering**
+* 🏆 Patent Co-Inventor (Asthma Diagnostic System)
+* 💡 Love solving complex problems through code
+
+---
+
+## 🏆 Coding Profiles
+
+* 🟡 **Codeforces (Expert - 1628)**
+  https://codeforces.com/profile/-Sterben-
+* 🟠 **LeetCode (Knight - 1929)**
+  https://leetcode.com/u/Sterben
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:**
+`Python` `C++` `SQL`
+
+**Backend & Systems:**
+`FastAPI` `Flask` `WebSocket` `WebRTC` `Multithreading` `Async I/O`
+
+**AI/ML:**
+`PyTorch` `TensorFlow` `HuggingFace` `scikit-learn`
+
+**Cloud & Tools:**
+`AWS` `GCP` `MongoDB` `PostgreSQL` `Linux` `Git`
+
+## 📫 Connect With Me
+
+* 📧 [j.anand.dev@gmail.com](mailto:j.anand.dev@gmail.com)
+* 📧 [aj230703@gmail.com](mailto:aj230703@gmail.com) [OLD]
+* 💼 LinkedIn: https://www.linkedin.com/in/abstractanand/
+
+---
+
+<p align="center">
+  ⚡ “Build systems. Break limits. Repeat.”
+</p>
