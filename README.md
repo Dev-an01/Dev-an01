@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm an AI engineer, full-stack developer, and computer science graduate from IIIT Jabalpur. I build products end to end: interfaces, backend APIs, data pipelines, model orchestration, testing, and deployment.
+I'm an Software Engineer interested in building scalable software systems and AI-powered applications, and computer science graduate from IIIT Jabalpur. I build products end to end: interfaces, backend APIs, data pipelines, model orchestration, testing, and deployment.
 
 My recent work focuses on conversational systems, retrieval-augmented generation, hybrid search, and reliable AI services. I enjoy understanding what sits beneath a framework, so several of my projects implement retrieval, chunking, ranking, grounding, and evaluation directly instead of hiding them behind a managed platform.
 
